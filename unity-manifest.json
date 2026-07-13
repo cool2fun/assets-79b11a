@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "game": "plants-vs-zombies-newmap",
+  "generatedAt": "2026-07-13T06:39:41.253Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/15959ae4718d2e58a21d3448a3766e4f.data.br": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 14344213,
+      "sha256": "69c0a437ad01e6870206095382bb57e08049b0e9390edce17f0fdb65951bc4c1",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-69c0a437ad01e687/part-000.bin",
+          "size": 14344213,
+          "sha256": "69c0a437ad01e6870206095382bb57e08049b0e9390edce17f0fdb65951bc4c1"
+        }
+      ]
+    },
+    "Build/7e018463b16c7829b7e18925d0a99ed1.wasm.br": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 13710983,
+      "sha256": "2fe0b4a359228f126a69726f3e9098a623dd0599f66a45e001e6eb7867427e05",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-2fe0b4a359228f12/part-000.bin",
+          "size": 13710983,
+          "sha256": "2fe0b4a359228f126a69726f3e9098a623dd0599f66a45e001e6eb7867427e05"
+        }
+      ]
+    },
+    "Build/d98997d56b6995242ff85b2a0ce90f14.js.br": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 373242,
+      "sha256": "c69bfb407eb6392a50b51576dc4243d987d2091d6a95031f79f817978a5aaf38",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-c69bfb407eb6392a/part-000.bin",
+          "size": 373242,
+          "sha256": "c69bfb407eb6392a50b51576dc4243d987d2091d6a95031f79f817978a5aaf38"
+        }
+      ]
+    }
+  }
+}
